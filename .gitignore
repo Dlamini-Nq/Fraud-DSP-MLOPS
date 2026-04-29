@@ -1,7 +1,35 @@
-# Byte-compiled / optimized / DLL files
+# --- System / IDE Files ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# --- Python & Environment ---
 __pycache__/
 *.py[codz]
 *$py.class
+.env
+venv/
+env/
+
+# --- Fraud Detection / ML Specific ---
+# Exclude serialized models (Pickles)
+*.pkl
+*.joblib
+models/
+
+# Exclude datasets (Usually too large for Git)
+data/
+*.csv
+*.parquet
+
+# --- Logging & Monitoring ---
+logs/
+*.log
+
+# --- DSP / Build Artifacts ---
+build/
+dist/
 
 # C extensions
 *.so
@@ -56,7 +84,6 @@ cover/
 *.pot
 
 # Django stuff:
-*.log
 local_settings.py
 db.sqlite3
 db.sqlite3-journal
@@ -148,11 +175,8 @@ activemq-data/
 *.sage.py
 
 # Environments
-.env
 .envrc
 .venv
-env/
-venv/
 ENV/
 env.bak/
 venv.bak/
